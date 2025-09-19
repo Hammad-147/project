@@ -10,7 +10,7 @@ fun main() {
     library.addBook(book2)
     library.addBook(book3)
     library.addBook(book4)
-    library.borrowBook("yello")
+    library.borrowBook("yell")
     library.returnBook("yello")
     library.listavailableBooks()
 }
